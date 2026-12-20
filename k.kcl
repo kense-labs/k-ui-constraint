@@ -1,6 +1,6 @@
 package {
     name = "ui_constraint"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1204 K 约束求解布局 (用户界面 / 界面基础)"
