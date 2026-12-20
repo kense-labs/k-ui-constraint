@@ -1,7 +1,7 @@
 namespace ui_constraint;
 
 import std;
-import .internal.core;
+import .internal.ui_constraint_core;
 
 struct ConstraintSpec {
     viewport_w:  i64 = 100,
@@ -36,6 +36,6 @@ fn solve_layout(spec: ConstraintSpec&) -> SolvedBox {
     if lo > hi {
         return SolvedBox { ok: false, rc: 2, .. };
     }
-    let w = core::clamp_i64(spec.preferred_w, lo, hi);
+    let w = ui_constraint_core::clamp_i64(spec.preferred_w, lo, hi);
     return SolvedBox { ok: true, rc: 0, x: spec.margin_l, width: w };
 }
