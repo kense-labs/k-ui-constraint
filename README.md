@@ -1,6 +1,6 @@
 # k-ui-constraint
 
-K1204 · 约束求解布局 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1204 · 约束求解布局 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 线性盒约束布局求解器，按最小/最大宽高约束与边距锚点求解子视图坐标，拒绝不可满足约束和零尺寸视口。
 
@@ -11,7 +11,7 @@ K1204 · 约束求解布局 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ui_constraint;`：
 
 ```sh
-k add kense-labs/k-ui-constraint --version "^0.1.0"
+k add kense-labs/k-ui-constraint --version "^0.1.1"
 k lock
 k audit
 ```
