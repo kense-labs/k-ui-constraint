@@ -1,6 +1,6 @@
 namespace ui_constraint_core;
 
-fn clamp_i64(v: i64, lo: i64, hi: i64) -> i64 {
+inline fn clamp_i64(v: i64, lo: i64, hi: i64) -> i64 {
     if v < lo { return lo; }
     if v > hi { return hi; }
     return v;

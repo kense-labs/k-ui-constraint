@@ -19,14 +19,14 @@ struct SolvedBox {
     width: i64  = 0,
 }
 
-fn constraint_diagnostic(rc: i64) -> const u8[:] {
+inline fn constraint_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_constraint_bounds"; }
     if rc == 2 { return "unsatisfiable_constraints"; }
     return "unknown_error";
 }
 
-fn solve_layout(spec: ConstraintSpec&) -> SolvedBox {
+inline fn solve_layout(spec: ConstraintSpec&) -> SolvedBox {
     if spec.viewport_w <= 0 || spec.margin_l < 0 || spec.margin_r < 0 || spec.min_w <= 0 || spec.max_w < spec.min_w {
         return SolvedBox { ok: false, rc: 1, .. };
     }
